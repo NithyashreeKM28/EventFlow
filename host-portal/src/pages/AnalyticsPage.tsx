@@ -1,0 +1,2 @@
+import { Bar, BarChart, ResponsiveContainer, Tooltip, XAxis } from 'recharts'
+export default function AnalyticsPage(){const data=[{name:'Views',value:120},{name:'Sales',value:42},{name:'Check-ins',value:18}];return <><h1 className="text-3xl font-black">Analytics</h1><div className="card mt-6 h-80"><ResponsiveContainer><BarChart data={data}><XAxis dataKey="name"/><Tooltip/><Bar dataKey="value" fill="#0F6E56"/></BarChart></ResponsiveContainer></div><div className="card mt-6">Demographic table</div></>}

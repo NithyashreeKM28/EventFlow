@@ -1,0 +1,3 @@
+import { useQuery } from '@tanstack/react-query'
+import { api } from '../lib/api'
+export default function DashboardPage(){const {data}=useQuery({queryKey:['analytics'],queryFn:()=>api.get('/api/portal/host/analytics').then(r=>r.data)});return <><h1 className="text-3xl font-black">Dashboard</h1><div className="mt-6 grid gap-4 md:grid-cols-3"><div className="card"><p>Events</p><b className="text-3xl">{data?.events||0}</b></div><div className="card"><p>Bookings</p><b className="text-3xl">{data?.bookings||0}</b></div><div className="card"><p>Revenue</p><b className="text-3xl">₹0</b></div></div><div className="card mt-6">Recent bookings feed</div></>}

@@ -1,0 +1,1 @@
+export default function NotificationsPage(){return <><h1 className="text-3xl font-black">Notifications</h1><div className="card mt-6 grid gap-3"><input className="input" placeholder="City"/><input className="input" placeholder="Subject"/><textarea className="input" placeholder="Message"/><button className="btn w-fit">Send push/email</button></div></>}

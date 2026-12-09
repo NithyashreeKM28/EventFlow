@@ -1,0 +1,2 @@
+const sections=['Basic info','Date','Venue','Media','Tickets','Seats','Access','Type details','Publish']
+export default function CreateEventPage(){return <><h1 className="text-3xl font-black">Create event</h1><div className="mt-6 grid gap-4">{sections.map(s=><section className="card" key={s}><h2 className="font-black">{s}</h2><p className="text-sm text-slate-500">Form fields for {s.toLowerCase()}.</p></section>)}</div></>}

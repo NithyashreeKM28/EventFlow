@@ -1,0 +1,1 @@
+export default function AttendeesPage(){return <><h1 className="text-3xl font-black">Attendees</h1><div className="card mt-6"><input className="input" placeholder="Search attendees"/><button className="btn mt-3">Export CSV</button></div></>}

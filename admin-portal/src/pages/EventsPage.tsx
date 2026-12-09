@@ -1,0 +1,3 @@
+import { useQuery } from '@tanstack/react-query'
+import { api } from '../lib/api'
+export default function EventsPage(){const {data=[]}=useQuery({queryKey:['admin-events'],queryFn:()=>api.get('/api/portal/admin/events').then(r=>r.data)});return <><h1 className="text-3xl font-black">All events</h1><div className="card mt-6 overflow-x-auto"><table className="w-full text-left text-sm"><tbody>{data.map((e:any)=><tr key={e.id} className="border-b"><td className="py-3 font-bold">{e.title}</td><td>{e.category}</td><td>{e.status}</td><td>{e.is_featured?'Featured':'Standard'}</td></tr>)}</tbody></table></div></>}

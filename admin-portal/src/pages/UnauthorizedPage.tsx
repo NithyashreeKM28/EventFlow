@@ -1,0 +1,1 @@
+export default function UnauthorizedPage(){return <main className="grid min-h-screen place-items-center"><div className="card text-center"><h1 className="text-3xl font-black">Unauthorized</h1><p className="mt-2 text-slate-500">This area requires Super Admin access.</p></div></main>}
